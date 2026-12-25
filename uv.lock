@@ -747,16 +747,16 @@ wheels = [
 
 [[package]]
 name = "mapbox-vector-tile"
-version = "2.2.0"
+version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "protobuf" },
     { name = "pyclipper" },
     { name = "shapely" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e9/e0/b511bd7433105d363f37bb83f00a6e15502b04ebcec68c25e3da630d2b53/mapbox_vector_tile-2.2.0.tar.gz", hash = "sha256:9fbf2e94890429ccdaf8e047019dccadd9deb03f5b2ae9b5c5561d27a20a0eb3", size = 26038, upload-time = "2025-07-08T02:20:09.532Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/06/47/f6192be18ae53147393eebf5aa823c1a938dfcaacb9519c94f73654e113f/mapbox_vector_tile-2.3.0.tar.gz", hash = "sha256:c2e2dddcece2df0b65922971b4afcc98fda55d29712618f91cce2d528c7a74dd", size = 26115, upload-time = "2026-12-11T02:20:31.22Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/50/79/cb2a50533c9c3b545eace2deffba0d002b56713c68b26b6ac1e53a4c1d18/mapbox_vector_tile-2.2.0-py3-none-any.whl", hash = "sha256:d26ad320ade60cc6c0b66edc6ee4b6f53663aedf0b444b115c6ba68e9ba1e6d1", size = 23986, upload-time = "2025-07-08T02:20:08.415Z" },
+    { url = "https://files.pythonhosted.org/packages/f9/57/7cd255a82fe59f88dcf51a77eb6a5cc672512cd0ad17b48f48b0abd95c06/mapbox_vector_tile-2.3.0-py3-none-any.whl", hash = "sha256:26fd6c376f977786cf59269bb2415266509d84ee79df86d858c74d88a06c588a", size = 24043, upload-time = "2026-12-11T02:20:32.126Z" },
 ]
 
 [[package]]
@@ -1019,11 +1019,11 @@ wheels = [
 
 [[package]]
 name = "pmtiles"
-version = "3.8.1"
+version = "3.8.2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/b9/b4/d1f0d62e37c885c441ef34360a72d9350ab87924ac5eb60b762ef9e14466/pmtiles-3.8.1.tar.gz", hash = "sha256:0f594a61b37fca039f06162428781f76a4233f5beea94444702f0dc41f20f007", size = 14931, upload-time = "2026-09-16T18:37:09.704Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c6/01/7e64b30a801478686bebf0dd2ddcdb74b5314d6aef064979d4cd08b35477/pmtiles-3.8.2.tar.gz", hash = "sha256:0adce945de29ede94c551bb6498db20624759faba6cb4bfb3efbfc4dc66fdfce", size = 14982, upload-time = "2026-12-11T22:09:18.081Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/06/d4/1c451e0fb91caa3826a4ea34514ee6742802db3cbef3209976051e989d17/pmtiles-3.8.1-py3-none-any.whl", hash = "sha256:718561bb21f8c7dd5464fdcc3b9ad0e7b1c917be60ddfdf9a5ab56b8c67f7bde", size = 17058, upload-time = "2026-09-16T18:37:08.283Z" },
+    { url = "https://files.pythonhosted.org/packages/8e/c6/19d630bb87b04eca4bfb51481b0ffd07f848a7ca7494a6b8fa9afa0ea845/pmtiles-3.8.2-py3-none-any.whl", hash = "sha256:32248f65ac1bb19f1e03ed196b82aec3c296f29af04824a9158ab2479ebb59d7", size = 17092, upload-time = "2026-12-11T22:09:16.965Z" },
 ]
 
 [[package]]
@@ -1558,8 +1558,8 @@ test-extras = [
 [package.metadata]
 requires-dist = [
     { name = "click", specifier = "==8.5.1" },
-    { name = "mapbox-vector-tile", specifier = "==2.2.0" },
-    { name = "pmtiles", specifier = "==3.8.1" },
+    { name = "mapbox-vector-tile", specifier = "==2.3.0" },
+    { name = "pmtiles", specifier = "==3.8.2" },
 ]
 
 [package.metadata.requires-dev]
